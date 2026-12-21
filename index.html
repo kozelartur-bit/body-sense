@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Body Sense — Для дома, города, путешествий</title>
+  <meta name="description" content="Каталог Body Sense. Лонгсливы, футболки, майки, брюки, шорты и худи. Соберите подборку и уточните наличие в Instagram.">
+  <link rel="icon" type="image/png" href="bs.png">
+  <meta name="theme-color" content="#fcf7f4">
+  <link rel="preload" href="fonts/cormorantgaramond.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="fonts/manrope.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="looks/s24.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="collection.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="./"><img src="body-sense.png" alt="Body Sense"></a>
+    <nav><button id="looks">Образы</button><button id="catalog">Каталог</button><button id="about">О бренде</button></nav>
+    <div class="tools">
+      <button id="likes" aria-label="Избранное"></button>
+      <button id="bag" aria-label="Корзина"></button>
+      <button id="menu" aria-label="Меню"><svg viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg></button>
+    </div>
+  </header>
+  <main>
+    <section aria-label="Карусель образов">
+      <div class="intro"><h1>Выбери образ</h1><span>Для дома, города, путешествий</span></div>
+      <div id="stage"></div>
+      <div class="controls">
+        <button id="prev" aria-label="Предыдущий образ"></button>
+        <span id="counter"></span>
+        <button id="next" aria-label="Следующий образ"></button>
+      </div>
+    </section>
+    <aside id="details">
+      <div class="line"><small id="number"></small><button id="favorite" aria-label="В избранное"></button></div>
+      <div id="info" aria-live="polite"></div>
+      <div class="options">
+        <div id="color"></div>
+        <div id="swatches"></div>
+      </div>
+      <div id="photos"></div>
+      <div class="bottom">
+        <p id="sizes"></p>
+        <button class="black" id="add">Добавить в корзину</button>
+        <button id="direct">Уточнить цену и наличие</button>
+      </div>
+    </aside>
+  </main>
+  <dialog aria-labelledby="title">
+    <div class="line bar"><h2 id="title"></h2><button id="closeDialog" aria-label="Закрыть">×</button></div>
+    <div id="content"></div>
+  </dialog>
+</body></html>
